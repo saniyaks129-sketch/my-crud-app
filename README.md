@@ -15,5 +15,5 @@ I kept forgetting the exact weight and reps I lifted during my previous gym sess
 - **Deployment:** Render (Backend), Netlify (Frontend)
 
 ## Live Deployment
-- **Frontend URL:** PASTE_YOUR_NETLIFY_URL_HERE
-- **Backend URL:** PASTE_YOUR_RENDER_URL_HERE
+- **Frontend URL:** https://shimmering-pavlova-b648dd.netlify.app/
+- **Backend URL:** https://my-crud-app-lgd0.onrender.com
